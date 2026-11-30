@@ -51,4 +51,13 @@ printf("(God, I'm weird...)");
 printf("\n\n");
 system("sleep 2");
 // Clover: 
+printf("Damn, knows my coffee order, knows it's the only thing I can drink that has coffee in it...");
+printf("\n\n");
+system("sleep 2");
+// Clover:
+printf("Caramel frappe, whipped cream and extra caramel... On my desk every day before I get into class... Damn, it's dumb, but I love that...");
+printf("\n\n");
+system("sleep 2");
+// Clover:
+
 
