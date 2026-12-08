@@ -22,11 +22,11 @@ printf("\n");
 system("sleep 2");
 // Tetomi
 printf("(Let's get it)");
-printf("\n\n");
+printf("\n");
 system("sleep 2");
 // GUMI: 
 printf("Wait, is that... Dash?");
-printf("\n");
+printf("\n\n");
 system("sleep 2");
 // Tetomi:
 printf("Tall, rainbow hair down to her back, bright magenta eyes, black skateboard with bright blue wheels, black base, with a logo on the top...");
@@ -38,11 +38,11 @@ printf("\n");
 system("sleep 2");
 // Tetomi & GUMI:
 printf("(Hey! Let's go!)");
-printf("\n\n");
+printf("\n");
 system("sleep 2");
 // GUMI:
 printf("Hey, Tetomi, go talk to her.");
-printf("\n");
+printf("\n\n");
 system("sleep 2");
 // Tetomi:
 printf("Huh?");
