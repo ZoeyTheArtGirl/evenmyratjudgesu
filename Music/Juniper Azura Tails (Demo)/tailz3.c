@@ -21,4 +21,22 @@ printf("'Sup? It's Juniper. They call me tailz, though.");
 printf("\n");
 system("sleep 2");
 // Tetomi:
+printf("Purple fringe and sides, light lavender eyes, rainbow back to her hips...");
+printf("\n");
+system("sleep 2");
+// Tetomi:
+printf("College girl, always breaking rules and boundaries...");
+printf("\n\n");
+system("sleep 2");
+// tailz: 
+printf("Damn, you got that right.");
+printf("\n");
+system("sleep 2");
+// Tetomi: 
+printf("(Hey!)");
+printf("\n");
+system("sleep 2");
+// tailz: 
+
+
 
