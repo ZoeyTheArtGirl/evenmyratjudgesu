@@ -18,3 +18,4 @@ printf("\n");
 system("sleep 2");
 // tailz:
 
+// Oh, btw, EMeLie: EM = 'Em' from Emily, 'e' = from Ramirez, 'L' from Emily, 'i' from Ramirez, and 'e' from Candice.
