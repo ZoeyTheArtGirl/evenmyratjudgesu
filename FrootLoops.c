@@ -1,7 +1,7 @@
 // Written by Zoey 'May' Franklin
 // Copyright (C) Zoey 'May' Franklin, December 11th, 2026
 
-// Froot Loops - basically a better version of my rCat exploit.
+// Froot Loops - basically a better version of my rCat exploit from ages ago.
 // Get it? Because -f root sounds like Froot Loops?
 
 
